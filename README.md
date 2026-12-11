@@ -143,3 +143,25 @@ A full-stack project exploring AI-assisted interviews and candidate assessment.
 ## A Little More About Me
 
 I'm still learning, especially at the intersection of backend development, AI, and practical business applications. If you're working on something similar, have advice, or want to collaborate, I'd be glad to hear from you. 🙏
+
+## Currently Learning
+
+- 🐹 **Go:** Practicing concurrency, building small services, and understanding idiomatic Go.
+- 🏗️ **System Design:** Studying how to design scalable, maintainable backends.
+- 🟢 **TypeScript & Node.js:** Going deeper into typing, API design, and testing.
+| 🐘 **PHP** | Laravel projects | Backend web apps and APIs | Comfortable with Laravel for fast, full-featured web apps. |
+| 🐹 **Go** | Learning | Small services and workers | Still early, but actively practicing. |
+
+---
+
+## Mentoring & Training
+
+Besides building software, I enjoy helping others learn. I've worked as a coding and AI mentor and facilitator for universities and training institutions, and I've trained company employees to build report dashboards. Teaching keeps me honest about what I actually understand.
+
+---
+
+## GitHub Stats
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mwyzer&layout=compact&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mwyzer&show_icons=true&hide_border=true)
+
